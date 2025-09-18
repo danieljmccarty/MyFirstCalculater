@@ -1,0 +1,17 @@
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.Form1.resources
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.csproj.GenerateResource.cache
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.AssemblyInfoInputs.cache
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.AssemblyInfo.cs
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.csproj.CoreCompileInputs.cache
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\bin\Debug\net7.0-windows\MyFirstCalculater.exe
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\bin\Debug\net7.0-windows\MyFirstCalculater.deps.json
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\bin\Debug\net7.0-windows\MyFirstCalculater.runtimeconfig.json
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\bin\Debug\net7.0-windows\MyFirstCalculater.dll
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\bin\Debug\net7.0-windows\MyFirstCalculater.pdb
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.dll
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\refint\MyFirstCalculater.dll
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.pdb
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.genruntimeconfig.cache
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\ref\MyFirstCalculater.dll
+C:\Users\DANIELMCCARTY\source\repos\MyFirstCalculater\MyFirstCalculater\obj\Debug\net7.0-windows\MyFirstCalculater.Properties.Resources.resources
